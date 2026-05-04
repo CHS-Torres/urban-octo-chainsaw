@@ -1,0 +1,30 @@
+{
+  "clubName": "Centennial High School Chess Club",
+  "meetings": [
+    {
+      "day": "Wednesday",
+      "time": "3:30 PM",
+      "location": "Room 110"
+    }
+  ],
+  "members": [
+    {
+      "name": "Avery",
+      "level": "beginner"
+    },
+    {
+      "name": "Riley",
+      "level": "intermediate"
+    }
+  ],
+  "resources": [
+    {
+      "type": "lesson",
+      "title": "Piece movement and board setup"
+    },
+    {
+      "type": "tactic",
+      "title": "Pins, forks, and skewers"
+    }
+  ]
+}

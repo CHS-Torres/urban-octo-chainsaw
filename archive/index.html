@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Centennial High School Chess Club</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="scroll-progress"></div>
+  <canvas id="brush-canvas"></canvas>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <h1>Centennial High School Chess Club</h1>
+        <p class="tagline">Learn chess, practice strategy, and grow as a team.</p>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#learn">Learn</a>
+        <a href="#club">Club</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h2>Build your chess skills with simple lessons and club activities.</h2>
+          <p>Explore openings, tactics, and club events using a friendly high school website design.</p>
+          <div class="button-row">
+            <button class="btn" id="learn-button">Explore Learning</button>
+            <button class="btn btn-alt" id="join-button">Join the Club</button>
+          </div>
+        </div>
+        <div class="hero-card hover-card" data-label="Chess tactics">
+          <img src="images/learn-chess.jpg" alt="Chess board" />
+          <span class="card-label">Hover to see the board shine</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container section-light">
+      <h2>About the Club</h2>
+      <p>The Centennial High School Chess Club is a welcoming space for students to learn chess, practice puzzles, and prepare for tournaments together.</p>
+      <div class="info-grid">
+        <div class="info-card hover-card" data-label="Strategy and teamwork">
+          <img src="images/strategy.jpg" alt="Chess pieces on board" />
+          <h3>Strategy</h3>
+          <p>Learn opening ideas, middlegame plans, and how to think one move ahead.</p>
+        </div>
+        <div class="info-card hover-card" data-label="Fun club meetings">
+          <img src="images/teamwork.jpg" alt="Students playing chess" />
+          <h3>Teamwork</h3>
+          <p>Work with club members on puzzles, practice games, and friendly challenges.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="learn" class="container section-dark">
+      <h2>Learning Activities</h2>
+      <div class="cards-row">
+        <article class="card">
+          <h3>Chess Rules</h3>
+          <p>Start with the board, the pieces, and the moves each one can make.</p>
+        </article>
+        <article class="card">
+          <h3>Tactics</h3>
+          <p>See how pins, forks, and discovered attacks can win material quickly.</p>
+        </article>
+        <article class="card">
+          <h3>Checkmate Patterns</h3>
+          <p>Practice simple mating ideas that happen often in beginner games.</p>
+        </article>
+      </div>
+      <button class="btn" id="show-database">Load club database</button>
+      <p id="database-status" class="status-text">Database preview will appear here.</p>
+    </section>
+
+    <section id="club" class="container section-light">
+      <h2>Club Resources</h2>
+      <p>Use the buttons below to see how JavaScript can add interaction to your site.</p>
+      <div class="button-row">
+        <button class="btn" onclick="togglePanel('schedule-panel')">Show Schedule</button>
+        <button class="btn btn-alt" onclick="togglePanel('resources-panel')">Show Resources</button>
+      </div>
+      <div id="schedule-panel" class="panel hidden">
+        <h3>Weekly Meeting</h3>
+        <p>Wednesdays after school in room 110. Bring a chess set and your questions.</p>
+      </div>
+      <div id="resources-panel" class="panel hidden">
+        <h3>Resources Folder</h3>
+        <p>Your site can include a <code>data/</code> folder with a JSON database for club details, members, and events.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Centennial High School Chess Club | High school chess education and spirit.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
